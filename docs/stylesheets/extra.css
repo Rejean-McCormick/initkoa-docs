@@ -4,3 +4,9 @@
   --md-primary-fg-color--dark: #154b48;
   --md-accent-fg-color: #1e6864;
 }
+.md-header .koa-docs-home { display: block; color: inherit; }
+.md-header a.md-logo[data-wormhole] { display: inline-flex; align-items: center; }
+.md-header .koa-docs-home:focus-visible, .md-header a[data-wormhole]:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}

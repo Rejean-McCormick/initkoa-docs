@@ -24,6 +24,9 @@ theme:
 extra:
   homepage: https://initkoa.org
 
+extra_javascript:
+  - javascripts/wormhole.js
+
 extra_css:
   - stylesheets/extra.css
 
